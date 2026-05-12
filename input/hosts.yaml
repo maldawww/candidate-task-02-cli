@@ -1,0 +1,42 @@
+environments:
+  dev:
+    timezone: UTC
+    hosts:
+      - name: dev-api-1
+        service: api
+        role: application
+      - name: dev-worker-1
+        service: worker
+        role: background
+  stage:
+    timezone: UTC
+    hosts:
+      - name: stage-api-1
+        service: api
+        role: application
+      - name: stage-nginx-1
+        service: edge
+        role: proxy
+      - name: stage-db-1
+        service: postgres
+        role: database
+        timezone: Europe/Warsaw
+  prod:
+    timezone: UTC
+    hosts:
+      - name: prod-api-1
+        service: api
+        role: application
+      - name: prod-api-2
+        service: api
+        role: application
+      - name: prod-worker-1
+        service: worker
+        role: background
+      - name: prod-nginx-1
+        service: edge
+        role: proxy
+      - name: prod-db-1
+        service: postgres
+        role: database
+        timezone: Europe/Warsaw

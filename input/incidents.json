@@ -1,0 +1,28 @@
+{
+  "incidents": [
+    {
+      "id": "INC-2026-03-18-001",
+      "environment": "prod",
+      "title": "API latency spike with 502 errors",
+      "from": "2026-03-18T10:15:00Z",
+      "to": "2026-03-18T10:40:00Z",
+      "severity": "critical",
+      "notes": [
+        "users reported intermittent 502 responses",
+        "database saturation suspected"
+      ]
+    },
+    {
+      "id": "INC-2026-03-17-004",
+      "environment": "stage",
+      "title": "Short-lived deployment warning",
+      "from": "2026-03-17T09:00:00Z",
+      "to": "2026-03-17T09:10:00Z",
+      "severity": "warning",
+      "notes": [
+        "no customer impact",
+        "deployment completed successfully"
+      ]
+    }
+  ]
+}

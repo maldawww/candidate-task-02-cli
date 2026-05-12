@@ -1,0 +1,5 @@
+[2026-03-18 11:17:58 +0100] host=prod-db-1 service=postgres level=INFO msg="autovacuum cycle complete"
+[2026-03-18 11:18:02 +0100] host=prod-db-1 service=postgres level=ERROR msg="remaining connection slots are reserved for superuser connections"
+this-is-a-malformed-db-line-without-timestamp
+[2026-03-18 11:20:47 +0100] host=prod-db-1 service=postgres level=ERROR msg="too many clients already"
+[2026-03-18 11:38:05 +0100] host=prod-db-1 service=postgres level=WARN msg="connection pressure subsiding"

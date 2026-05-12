@@ -1,0 +1,3 @@
+timestamp,environment,service,metric,value,unit
+2026-03-18T10:18:00Z,stage,postgres,db_connection_usage_percent,44,percent
+2026-03-18T10:21:00Z,stage,queue,queue_backlog,12,count

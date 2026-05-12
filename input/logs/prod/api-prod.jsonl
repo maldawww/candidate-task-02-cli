@@ -1,0 +1,8 @@
+{"timestamp":"2026-03-18T10:14:58Z","level":"INFO","host":"prod-api-1","service":"api","message":"startup complete","response_time_ms":42}
+{"timestamp":"2026-03-18T10:15:04Z","level":"WARN","host":"prod-api-1","service":"api","message":"slow query observed","response_time_ms":889}
+{"timestamp":"2026-03-18T10:18:11Z","level":"ERROR","host":"prod-api-1","service":"api","message":"DB_POOL_EXHAUSTED while serving POST /checkout","response_time_ms":1480}
+{"timestamp":"2026-03-18T10:18:11Z","level":"ERROR","host":"prod-api-1","service":"api","message":"DB_POOL_EXHAUSTED while serving POST /checkout","response_time_ms":1480}
+{"timestamp":"2026-03-18T10:21:33Z","level":"ERROR","host":"prod-api-2","service":"api","message":"QueuePool limit reached, connection timed out","response_time_ms":1675}
+{"timestamp":"2026-03-18T10:23:19Z","level":"ERROR","host":"prod-api-2","service":"api","message":"unhandled exception in order submission","response_time_ms":1320}
+{"timestamp":"2026-03-18T10:32:49Z","level":"WARN","host":"prod-api-1","service":"api","message":"retry succeeded after database timeout","response_time_ms":910}
+{"timestamp":"2026-03-18T10:40:01Z","level":"INFO","host":"prod-api-1","service":"api","message":"traffic normalized","response_time_ms":120}

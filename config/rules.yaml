@@ -1,0 +1,70 @@
+window:
+  default_timezone: UTC
+
+severity_exit_codes:
+  ok: 0
+  warning: 1
+  critical: 2
+
+log_rules:
+  critical_patterns:
+    - id: db_pool_exhaustion
+      title: Database connection pool exhaustion
+      match_any:
+        - "DB_POOL_EXHAUSTED"
+        - "QueuePool limit reached"
+    - id: nginx_502_burst
+      title: Burst of upstream 502 errors
+      match_any:
+        - "status=502"
+        - "upstream prematurely closed connection"
+  warning_patterns:
+    - id: high_response_time_log
+      title: Slow responses in application logs
+      match_any:
+        - "response_time_ms="
+        - '"response_time_ms":'
+
+metric_rules:
+  cpu_percent_warning: 80
+  cpu_percent_critical: 90
+  memory_percent_warning: 85
+  memory_percent_critical: 92
+  response_time_p95_warning_ms: 800
+  response_time_p95_critical_ms: 1200
+  error_rate_warning_percent: 3
+  error_rate_critical_percent: 8
+
+correlation_rules:
+  - id: db_connection_saturation
+    title: Database saturation confirmed by logs and dependency metrics
+    severity: critical
+    service: postgres
+    log_match_any:
+      - "remaining connection slots are reserved"
+      - "too many clients already"
+    metric_name: db_connection_usage_percent
+    metric_gte: 95
+    within_minutes: 5
+  - id: queue_backlog_pressure
+    title: Queue backlog pressure visible in worker path
+    severity: warning
+    service: queue
+    log_match_any:
+      - "retrying payment sync after timeout"
+    metric_name: queue_backlog
+    metric_gte: 400
+    within_minutes: 10
+
+deduplication:
+  enabled: true
+  keys:
+    - timestamp
+    - host
+    - service
+    - message
+
+required_findings_for_prod_sample:
+  - db_pool_exhaustion
+  - nginx_502_burst
+  - db_connection_saturation

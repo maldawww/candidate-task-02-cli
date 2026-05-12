@@ -1,0 +1,19 @@
+services:
+  edge:
+    depends_on:
+      - api
+  api:
+    depends_on:
+      - postgres
+      - queue
+      - cache
+  worker:
+    depends_on:
+      - queue
+      - postgres
+  postgres:
+    depends_on: []
+  queue:
+    depends_on: []
+  cache:
+    depends_on: []

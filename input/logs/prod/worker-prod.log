@@ -1,0 +1,3 @@
+2026-03-18 10:16:03 level=INFO host=prod-worker-1 service=worker msg="job queue depth normal"
+2026-03-18 10:19:09 level=WARN host=prod-worker-1 service=worker msg="retrying payment sync after timeout"
+2026-03-18 10:30:01 level=INFO host=prod-worker-1 service=worker msg="backlog drained"

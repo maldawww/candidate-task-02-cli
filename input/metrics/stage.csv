@@ -1,0 +1,4 @@
+timestamp,environment,host,cpu_percent,memory_percent,response_time_p95_ms,error_rate_percent
+2026-03-18 10:15:00Z,stage,stage-api-1,44,55,130,0.0
+2026-03-18 10:20:00Z,stage,stage-api-1,48,57,150,0.0
+2026-03-18 10:35:00Z,stage,stage-api-1,52,61,180,0.2

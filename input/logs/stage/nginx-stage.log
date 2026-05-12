@@ -1,0 +1,2 @@
+2026-03-18T10:15:05Z host=stage-nginx-1 service=edge status=200 method=GET path=/health upstream_time=0.010 request_time=0.015
+2026-03-18T10:30:05Z host=stage-nginx-1 service=edge status=200 method=GET path=/health upstream_time=0.011 request_time=0.016

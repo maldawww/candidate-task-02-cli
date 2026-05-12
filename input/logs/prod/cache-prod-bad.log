@@ -1,0 +1,3 @@
+this is not a valid log line
+2026-03-18T10:19:00Z just some broken text without key value pairs
+{"timestamp": "2026-03-18T10:20:00Z", "host": "prod-api-1", "service": "api"

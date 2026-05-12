@@ -1,0 +1,3 @@
+timestamp,environment,host,cpu_percent,memory_percent,response_time_p95_ms,error_rate_percent
+2026-03-18T10:17:00Z,dev,dev-api-1,21,40,70,0.0
+2026-03-18T10:18:00Z,dev,dev-api-1,22,42,75,0.0

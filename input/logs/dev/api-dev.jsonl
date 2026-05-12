@@ -1,0 +1,2 @@
+{"timestamp":"2026-03-18T10:17:00Z","level":"INFO","host":"dev-api-1","service":"api","message":"test request","response_time_ms":55}
+{"timestamp":"2026-03-18T10:18:00Z","level":"INFO","host":"dev-api-1","service":"api","message":"test request","response_time_ms":61}

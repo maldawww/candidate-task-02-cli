@@ -1,0 +1,7 @@
+timestamp,environment,host,cpu_percent,memory_percent,response_time_p95_ms,error_rate_percent
+2026-03-18 11:15:00+01:00,prod,prod-api-1,71,78,640,2.1
+2026-03-18 11:20:00+01:00,prod,prod-api-1,94,93,1410,9.7
+2026-03-18 11:25:00+01:00,prod,prod-api-2,92,91,1375,8.9
+2026-03-18 11:30:00+01:00,prod,prod-api-2,86,88,1195,5.2
+2026-03-18 11:35:00+01:00,prod,prod-api-1,79,81,710,2.4
+2026-03-18 11:40:00+01:00,prod,prod-api-1,63,74,220,0.4
